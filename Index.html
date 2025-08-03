@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>دعوتنامه عروسی حسن و رضوان</title>
+  <style>
+    body {
+      font-family: Tahoma;
+      direction: rtl;
+      background: #fff0f5;
+      text-align: center;
+      padding: 2rem;
+      color: #333;
+    }
+    h1, h2 { color: #c2185b; }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    input {
+      padding: 0.7rem;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+      margin-top: 1rem;
+      width: 220px;
+    }
+    button {
+      padding: 1rem 2rem;
+      margin: 1rem;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .yes { background-color: #4CAF50; color: white; }
+    .no { background-color: #f44336; color: white; }
+    audio { display: none; }
+  </style>
+</head>
+<body>
+  <h1>💖 عروسی حسن و رضوان 💖</h1>
+
+  <img src="your-wedding-photo.jpg" alt="عکس عروسی">
+
+  <p><strong>📅 تاریخ:</strong> پنج‌شنبه، ۲۰ شهریور ۱۴۰۴</p>
+  <p><strong>🕗 ساعت:</strong> ساعت ۸ شب تا پاسی از شب</p>
+  <p><strong>📍 مکان:</strong> تالار سیمرغ، میدان شهدای کوشک به سمت فرید خراسانی</p>
+
+  <h2>میای جشن؟</h2>
+  <input id="name" placeholder="اسم خودتو وارد کن">
+  <br>
+  <button class="yes" onclick="sendRSVP(true)">✅ میام</button>
+  <button class="no" onclick="sendRSVP(false)">❌ نمیام</button>
+
+  <audio autoplay loop id="bg-music">
+    <source src="https://files.catbox.moe/qix2z6.mp3" type="audio/mpeg">
+    مرورگر شما از پخش موزیک پشتیبانی نمی‌کند.
+  </audio>
+
+  <script>
+    function sendRSVP(willCome) {
+      const name = document.getElementById('name').value;
+      if (!name.trim()) {
+        alert("لطفاً اسمتو وارد کن");
+        return;
+      }
+      alert(`${name} گفت: ${willCome ? 'میام! 🎉' : 'نمیام 😢'}`);
+      // در صورت نیاز به ذخیره، اینجا میشه به سرور یا Google Sheets متصل کرد
+    }
+  </script>
+</body>
+</html>
